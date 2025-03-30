@@ -40,8 +40,8 @@
 | `/users`               | GET         | - 전체 사용자 목록 조회<br> - 관리자 전용, 사용자 활동 기록(참여, 주문 내역) 포함                                                        |
 | `/users/{userId}`      | GET         | - 특정 사용자 프로필 조회<br> - 개인정보, 참여 이력, 주문 내역 제공                                                                       |
 | `/users`               | POST        | - 회원가입 처리<br> - 중복 가입 방지 및 이메일/휴대폰 인증 절차 포함                                                                      |
-| `/users/{userId}`      | PUT         | - 사용자 정보 수정<br> - 민감 정보 보호 및 보안 강화 적용                                                                                 |
-| `/users/{userId}`      | DELETE      | - 사용자 계정 삭제<br> - 데이터 보존 정책 준수하여 처리                                                                                    |
+| `/users/{userId}`      | PUT         | - 사용자 정보 수정                                                                               |
+| `/users/{userId}`      | DELETE      | - 사용자 계정 삭제                                                                                    |
 | `/auth/login`          | POST        | - 로그인 처리<br> - 아이디/비밀번호 인증 후 세션 토큰 발급                                                                                 |
 | `/auth/logout`         | POST        | - 로그아웃 처리<br> - 세션 종료 및 관련 기록 보존                                                                                          |
 | `/auth/password-reset` | POST        | - 비밀번호 재설정 요청 처리<br> - 사용자 및 이메일 인증 절차 포함                                                                          |
